@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "test": "vitest",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "jsdom": "^28.1.0",
+    "vitest": "^4.0.18"
+  }
+}
